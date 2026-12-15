@@ -1,14 +1,14 @@
 [
   {
     "refRateType": "SOFR",
-    "refRateDt": "2026-12-11",
+    "refRateDt": "2026-12-14",
     "revisionIndicator": false,
-    "dailyRate": 4.13,
+    "dailyRate": 4.14,
     "ratePercentile1st": 4.09,
-    "ratePercentile25th": 4.10,
-    "ratePercentile75th": 4.18,
+    "ratePercentile25th": 4.12,
+    "ratePercentile75th": 4.19,
     "ratePercentile99th": 4.22,
-    "tradingVolume": 3222,
+    "tradingVolume": 3270,
     "footnoteId": 0
   }
 ]
